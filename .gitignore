@@ -1,0 +1,10 @@
+bin/
+out/
+*.class
+*.jar
+*.bak
+*.tmp
+data_qlns.txt*
+.metadata/
+.idea/
+.DS_Store
